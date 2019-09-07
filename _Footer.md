@@ -1,5 +1,4 @@
 ![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/new.png)
 Call for Participants for
 
-**The Southeast Asia International Joint-Research and Training Program**
-**on Environmentally Green Technology and Sustainable Energy: Water-Energy Nexus**
+**[The Southeast Asia International Joint-Research and Training Program on Environmentally Green Technology and Sustainable Energy: Water-Energy Nexus](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/7.-108%E5%B9%B411%E6%9C%88)**
