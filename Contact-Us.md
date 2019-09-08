@@ -1,7 +1,7 @@
 
 
 
-## [NTHU](http://www.nthu.edu.tw/) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/detail.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/contact/nthu.pdf) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gm.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/contact/nthu_googlemap.pdf) :
+## [NTHU](http://www.nthu.edu.tw/) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gm.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/blob/master/contact/nthu_googlemap.pdf) :
 
 Tsing Hua International College, National Tsing Hua University (NTHU)
 
@@ -17,7 +17,7 @@ Universiti Teknologi Malaysia (UTM), Johor Bahru, Malaysia
 
 e-mail: firdausw@utm.my (Dr. Mohd Firdaus Abdul-Wahab)
 
-## [USM](http://www.usm.my):
+## [USM](http://www.usm.my) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/detail.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/blob/master/contact/usm.pdf) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gm.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/blob/master/contact/usm_googlemap.pdf) :
 
 School of Chemical Sciences, Universiti Sains Malaysia (USM)
 
@@ -25,7 +25,7 @@ School of Chemical Sciences, Universiti Sains Malaysia (USM)
 
 e-mail: hllee@usm.my (Dr. Hooi Ling Lee)
 
-## [UniMAP](https://www.unimap.edu.my/):
+## [UniMAP](https://www.unimap.edu.my/) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/detail.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/blob/master/contact/unimap.pdf) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gm.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/blob/master/contact/unimap_googlemap.pdf) :
 
 Centre of Excellence Biomass Utilization, Universiti Malaysia Perlis (UniMAP)
 
