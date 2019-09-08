@@ -1,3 +1,9 @@
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/home.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki)
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/contact.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/Contact-Us)
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/event.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/Event)
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gallery.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/Gallery)
+
+
 ![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/gallery/unimap/1.jpg)
 
 ![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/gallery/unimap/2.jpg)
