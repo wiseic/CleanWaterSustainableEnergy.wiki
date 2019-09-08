@@ -1,3 +1,8 @@
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/home.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki)
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/contact.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/Contact-Us)
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/event.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/Event)
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gallery.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/Gallery)
+
 # 馬來西亞理工大學與多校代表連袂來訪，與國立清華大學建立學術交流平台
 ## The delegates of Universiti Teknologi Malaysia and other universities visited National Tsing Hua University to establish the collaboration platform
 
