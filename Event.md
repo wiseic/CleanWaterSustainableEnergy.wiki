@@ -1,5 +1,3 @@
-# List of Events
-
 ## Year 2019
 1. [November](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/Event-2019-November): The Southeast Asia International Joint-Research and Training Program on Environmentally Green Technology and Sustainable Energy: Water-Energy Nexus
 1. [August](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/Event-2019-August): 臺馬潔淨水質與永續能源雙邊會議
