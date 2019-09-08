@@ -1,3 +1,8 @@
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/home.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki)
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/contact.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/Contact-Us)
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/event.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/Event)
+[![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gallery.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/wiki/Gallery)
+
 # 科技部深耕馬來西亞 在南部及北部各成立科研中心
 
 科技部目前正積極推動「新南向政策」，鼓勵國內大專院校與學術機構與18個新南向目標國，透過多元與彈性方式，來增進我國與新南向目標國之實質合作與技術創新交流。國立清華大學在科技部的支持下，與馬來西亞理工大學(Universiti Teknologi Malaysia, UTM)、馬來西亞理科大學(Universiti Sains Malaysia, USM)及馬來西亞大學玻璃市分校(Universiti Malaysia Perlis, UniMAP)形成聯盟，同時於馬來西亞南部及北部地區，分別設置潔淨水質與永續能源海外科學研究與技術創新中心辦公室，以積極推動臺馬間的交流合作，達到技術創新化與科技國際化目的。
