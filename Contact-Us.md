@@ -9,7 +9,7 @@ Tsing Hua International College, National Tsing Hua University (NTHU)
 
 e-mail: radoong@mx.nthu.edu.tw (Prof. Ruey-an Doong)
 
-## [UTM](http://www.utm.my/) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/detail.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/contact/utm.pdf) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gm.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/contact/utm_googlemap.pdf) :
+## [UTM](http://www.utm.my/) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/detail.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/blob/master/contact/utm.pdf) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gm.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/blob/master/contact/utm_googlemap.pdf) :
 
 Department of Biosciences, Faculty of Science, 
 
