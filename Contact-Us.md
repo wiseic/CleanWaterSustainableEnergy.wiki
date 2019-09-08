@@ -1,10 +1,7 @@
 
 
 
-## [NTHU](http://www.nthu.edu.tw/)
-![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/detail.png)
-![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gm.png)
-:
+## [NTHU](http://www.nthu.edu.tw/) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/detail.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/contact/nthu.pdf) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gm.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/contact/nthu_googlemap.pdf) :
 
 Tsing Hua International College, National Tsing Hua University (NTHU)
 
@@ -12,7 +9,8 @@ Tsing Hua International College, National Tsing Hua University (NTHU)
 
 e-mail: radoong@mx.nthu.edu.tw (Prof. Ruey-an Doong)
 
-## [UTM](http://www.utm.my/):
+## [UTM](http://www.utm.my/) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/detail.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/contact/utm.pdf) [![](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/webimages/gm.png)](https://github.com/wiseic/CleanWaterSustainableEnergy/raw/master/contact/utm_googlemap.pdf) :
+
 Department of Biosciences, Faculty of Science, 
 
 Universiti Teknologi Malaysia (UTM), Johor Bahru, Malaysia
