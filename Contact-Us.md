@@ -1,8 +1,6 @@
 
 
 
-# Contact Us:
-
 ## NTHU
 
 Tsing Hua International College, National Tsing Hua University (NTHU)
